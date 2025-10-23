@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Піца-Дріб: Скорочення</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🍕 Піца-Дріб: Скорочення</h1>
+        <p>Скоротіть дріб, щоб розділити піцу на найменшу можливу кількість рівних шматочків.</p>
+
+        <div class="task-area">
+            <div id="fraction-display" class="fraction">
+                <span id="numerator"></span>
+                <span class="divider">/</span>
+                <span id="denominator"></span>
+            </div>
+            <div id="pizza-container" class="pizza-container">
+                </div>
+        </div>
+
+        <div class="input-area">
+            <label for="input-numerator">Новий чисельник:</label>
+            <input type="number" id="input-numerator" min="1">
+            <label for="input-denominator">Новий знаменник:</label>
+            <input type="number" id="input-denominator" min="1">
+            <button onclick="checkAnswer()">Перевірити</button>
+            <button onclick="generateNewFraction()">Нове завдання</button>
+        </div>
+
+        <p id="message" class="message"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

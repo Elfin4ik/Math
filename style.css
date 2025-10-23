@@ -1,0 +1,99 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+}
+
+h1 {
+    color: #e55;
+    margin-bottom: 20px;
+}
+
+.fraction {
+    font-size: 3em;
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.divider {
+    margin: 0 10px;
+}
+
+/* Контейнер для піци - фіксований розмір та скоринка */
+.pizza-container {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin: 30px auto;
+    position: relative;
+    background: #e55; /* Колір скоринки */
+    padding: 10px; /* Створює видиму скоринку */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    /* Тепер .pizza-viz займе внутрішній простір */
+}
+
+/* Візуалізація шматочків - внутрішня частина піци */
+.pizza-viz {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    /* Тут JS задаватиме background: conic-gradient(...) */
+}
+
+.input-area {
+    margin-top: 20px;
+}
+
+.input-area label, .input-area input, .input-area button {
+    margin: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.input-area input {
+    width: 80px;
+    text-align: center;
+}
+
+.input-area button {
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+.input-area button:hover {
+    background-color: #45a049;
+}
+
+.message {
+    margin-top: 20px;
+    font-weight: bold;
+    min-height: 20px;
+}
+
+.correct {
+    color: #4CAF50;
+}
+
+.incorrect {
+    color: #e55;
+}
